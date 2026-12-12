@@ -1,50 +1,117 @@
-# MERN Commerce
+# Forma Ecommerce – MERN E-commerce Application
 
-A starter ecommerce application built with MongoDB, Express, React and Node.js.
+Forma Ecommerce is a full-stack online shopping application built using the MERN stack (MongoDB, Express.js, React and Node.js).
 
-## Requirements
+It provides customers with a responsive shopping experience, product browsing, shopping cart management and customer account registration.
+
+## Technologies Used
+
+**Frontend**
+- React
+- Vite
+- CSS
+
+**Backend**
+- Node.js
+- Express.js
+- REST API
+
+**Database & Authentication**
+- MongoDB
+- JWT Authentication
+
+## Features
+
+- Responsive product storefront
+- Product search
+- Category filtering
+- Product detail pages
+- Shopping cart with quantity controls
+- Customer registration and login
+- JWT-based authentication
+- Order creation for signed-in customers
+- MongoDB product, user and order models
+- Demo product seeder
+
+##  Live Demo
+
+**Frontend:** [Visit Forma Ecommerce](https://forma-ecommerce-1.onrender.com)
+
+**Backend:** [API Deployment](https://forma-ecommerce-2.onrender.com)
+
+##  Requirements
+
 - Node.js 20+
-- A MongoDB database (local MongoDB or MongoDB Atlas)
+- MongoDB local database or MongoDB Atlas
 
-## 1. Configure the backend
+##  Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/safiadow1-boop/forma-ecommerce.git
+cd forma-ecommerce
+```
+
+### 2. Configure the backend
+
 ```bash
 cd backend
 cp .env.example .env
 ```
-Open `backend/.env` and add your MongoDB connection string and a long JWT secret.
 
-## 2. Install and run the backend
+Open `backend/.env` and configure your MongoDB connection string and a strong JWT secret.
+
+### 3. Install and run the backend
+
 ```bash
 npm install
 npm run dev
 ```
-The API runs at http://localhost:5000.
 
-## 3. Install and run the frontend
-Open a second terminal:
+Backend runs at:
+
+`http://localhost:5000`
+
+### 4. Install and run the frontend
+
+Open another terminal:
+
 ```bash
 cd frontend
 npm install
 npm run dev
 ```
-Open the Vite URL shown in the terminal (usually http://localhost:5173).
 
-## Features
-- Responsive product storefront
-- Product search and category filtering
-- Product detail view
-- Shopping cart with quantity controls
-- Registration and login with JWT authentication
-- Order creation for signed-in customers
-- MongoDB product, user and order models
-- Demo product seeder
+Open the Vite URL displayed in your terminal, usually:
 
-## Seed demo products
-With the backend configured:
+`http://localhost:5173`
+
+##  Seed Demo Products
+
+To populate the database with demo products:
+
 ```bash
 cd backend
 npm run seed
 ```
 
-## Important
-This is a learning starter, not a production-ready store. Before taking real payments, add a payment provider, validate all inputs, configure rate limiting and security headers, use HTTPS, and review deployment secrets/CORS settings. The demo checkout creates an order record but does not charge a payment method.
+##  Security and Production Notes
+
+This project is a learning starter and is not yet production-ready.
+
+Before accepting real payments, additional improvements are required:
+
+- Integrate a payment provider.
+- Validate user inputs.
+- Configure rate limiting and security headers.
+- Use HTTPS.
+- Review deployment secrets and CORS settings.
+
+**Important:** The current demo checkout creates an order record but does not charge a payment method.
+
+##  Developer
+
+**Safi Abdikadir**
+
+[GitHub Profile](https://github.com/safiadow1-boop)
